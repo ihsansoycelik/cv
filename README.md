@@ -20,4 +20,4 @@ npm run build    # out/
 `main`'e yapılan her push siteyi yeniden yayınlar. Alan adı `lib/constants.ts` içindeki
 `WEBSITE_URL`'den gelir.
 
-`v2/` eski Vite sürümüdür. İlk sürüm Nim kişisel site şablonundan türetildi.
+İlk sürüm Nim kişisel site şablonundan türetildi.
